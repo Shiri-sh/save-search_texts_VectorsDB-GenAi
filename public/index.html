@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector Database System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Vector Database System with AI</h1>
+            <p>Save texts and search them using artificial intelligence</p>
+        </header>
+
+        <main>
+            <section class="save-section">
+                <h2>Save New Text</h2>
+                <div class="input-group">
+                    <textarea id="textInput" placeholder="Enter text to save..."></textarea>
+                    <button id="saveBtn">Save Text</button>
+                </div>
+            </section>
+
+            <section class="search-section">
+                <h2>Search and Get Answers</h2>
+                <div class="input-group">
+                    <input type="text" id="questionInput" placeholder="Ask a question...">
+                    <button id="searchBtn">Search</button>
+                </div>
+                <div id="answer" class="answer-box"></div>
+            </section>
+
+            <section class="documents-section">
+                <h2>Saved Documents</h2>
+                <button id="loadDocsBtn">Load Documents</button>
+                <div id="documentsList" class="documents-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
